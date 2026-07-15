@@ -1,0 +1,770 @@
+:root{
+    --section-space:90px;
+    --primary:#88AEDD;
+    --primary-dark:#5476A8;
+    --primary-light:#EAF4FC;
+
+    --background:#FCFBF8;
+    --text:#555;
+
+    --white:#FFF;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    /* Ruta hacia tu textura PNG */
+    background: url("../assets/background/paper.png") center center / cover no-repeat fixed;
+    background-color: #eef2f7; /* Color de respaldo si tarda en cargar */
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.container{
+
+    width:100%;
+    max-width:480px;
+}
+.invitation{
+
+    background:#FFF;
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.08);
+
+    border:1px solid rgba(84,118,168,.10);
+
+}
+
+.hero{
+
+    position:relative;
+
+    background:
+        url("../assets/background/paper.jpg")
+        center center / cover;
+
+    background-color:white;
+
+    padding:var(--section-space) 35px;
+
+    text-align:center;
+
+    overflow:hidden;
+    .hero{
+
+    padding-left:25px;
+    padding-right:25px;
+
+}
+
+}
+
+.subtitle {
+    display: block;
+    color: var(--primary-dark);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px; /* Bajamos un pelín el tamaño para darle más jerarquía al nombre de Sara */
+    font-weight: 400; /* Peso más ligero y fino */
+    font-style: italic; /* ¡El toque mágico de la Opción 1! */
+    letter-spacing: 1px; /* Separación sutil entre letras para que respire */
+    margin-bottom: 12px; /* Un poco más de aire hacia abajo */
+    opacity: 0.9; /* Suaviza ligeramente el color sin perder legibilidad */
+}
+h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:60px;
+
+    color:var(--primary-dark);
+
+    font-weight:400;
+
+    line-height:1.1;
+}
+
+.divider{
+
+    width:80px;
+
+    height:2px;
+
+    background:var(--primary);
+
+    margin:25px auto;
+}
+
+.phrase {
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    font-style: italic; /* Las frases en itálica siempre conectan más con la emoción */
+    color: #5d6770; /* Un tono gris azulado muy sutil que combina con tu paleta */
+    line-height: 2.0;
+    max-width: 330px;
+    margin: 0 auto 35px;
+}
+.party-section .event-card p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic;
+    /* Le da el toque romántico */
+    font-weight: 500;
+    color: #5d6770;
+    /* Gris azulado suave que va con tus acuarelas */
+    line-height: 1.6;
+    max-width: 300px;
+    margin: 10px auto 35px;
+    /* Reducimos un poco el margen superior */
+
+}
+.event-date{
+
+    color:var(--primary-dark);
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    margin-bottom:35px;
+}
+
+.open-btn{
+
+    background:linear-gradient(
+        135deg,
+        #8EB8E5,
+        #5476A8
+    );
+
+    color:white;
+
+    border:none;
+
+    padding:18px 46px;
+
+    border-radius:50px;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    transition: all .35s ease;
+
+    box-shadow:
+
+    0 12px 25px rgba(84,118,168,.25);
+
+    letter-spacing:.5px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+.open-btn:hover{
+
+    transform: translateY(-4px) scale(1.03);
+
+    box-shadow: 0 18px 35px rgba(84,118,168,.30);
+
+}
+
+/* FLORES */
+
+.flower{
+
+    animation:floatFlower 10s ease-in-out infinite; 
+
+    position:absolute;
+
+    pointer-events:none;
+
+    user-select:none;
+
+    z-index:1;
+
+    opacity:.95;
+
+}
+
+/* Superior izquierda */
+
+.top-left{
+
+    width:170px;
+
+    top:0;
+
+    left:0;
+
+}
+
+/* Superior derecha */
+
+.top-right{
+
+    width:170px;
+
+    top:0;
+
+    right:0;
+
+}
+
+/* Inferior izquierda */
+
+.bottom-left{
+
+    width:170px;
+
+    bottom:0;
+
+    left:0;
+
+}
+
+/* Inferior derecha */
+
+.bottom-right{
+
+    width:170px;
+
+    bottom:0;
+
+    right:0;
+
+}
+.crown{
+    width: 75px;
+    margin-bottom: 18px;
+}
+/*==========================
+    CONTADOR
+==========================*/
+
+.countdown-section {
+    position: relative;
+    /* Cambiamos de 'padding: var(--section-space) 35px;' a esto: */
+    padding: var(--section-space) 35px 15px; /* 90px arriba, 35px lados, solo 15px abajo */
+    text-align: center;
+    overflow: hidden;
+    border-top: 1px solid rgba(84,118,168,.08);
+}
+
+.countdown-section h2 {
+    font-family: 'Cormorant Garamond', serif; /* Mantener la fuente elegante */
+    font-size: 42px; /* Tu tamaño original */
+    font-weight: 500; /* Un peso medio para que se vea refinado, no muy grueso */
+    font-style: italic; /* ¡El toque mágico de la Opción 1! */
+    color: var(--primary-dark); /* Tu color original */
+    margin-bottom: 25px; /* Un poco más de espacio abajo para que respire */
+    line-height: 1.2; /* Ajuste sutil para que las mayúsculas con tilde no choquen */
+}
+
+.count-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic; /* Le da el toque romántico */
+    font-weight: 500;
+    color: #5d6770; /* Gris azulado suave que va con tus acuarelas */
+    line-height: 1.6;
+    max-width: 300px;
+    margin: 10px auto 35px; /* Reducimos un poco el margen superior */
+}
+
+.countdown{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:15px;
+
+}
+
+.time-box{
+    
+    background:linear-gradient(
+        180deg,
+        #FFFFFF,
+        #EEF5FC
+    );
+
+    border-radius:20px;
+
+    padding:20px 10px;
+
+    box-shadow:0 8px 20px rgba(84,118,168,.12);
+
+    transition:.35s ease;
+
+}
+
+.time-box:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.time-box span{
+
+    display:block;
+
+    font-size:38px;
+
+    font-weight:600;
+
+    color:var(--primary-dark);
+
+}
+
+.time-box small{
+
+    color:#777;
+
+    font-size:13px;
+
+}
+/*==========================
+    MENSAJE
+==========================*/
+
+.message-section {
+    margin-top: 10px; /* Reducido de 30px a 10px */
+}
+
+.message-card {
+    /* Cambiamos de 'padding: var(--section-space) 35px;' a esto: */
+    padding: 15px 35px var(--section-space); /* solo 15px arriba, 35px lados, 90px abajo */
+    text-align: center;
+}
+
+.message-card h2 {
+    font-family: 'Cormorant Garamond', serif; /* Mantener la fuente elegante */
+    font-size: 42px; /* Tu tamaño original */
+    font-weight: 500; /* Un peso medio para que se vea refinado, no muy grueso */
+    font-style: italic; /* ¡El toque mágico de la Opción 1! */
+    color: var(--primary-dark); /* Tu color original */
+    margin-bottom: 25px; /* Un poco más de espacio abajo para que respire */
+    line-height: 1.2; /* Ajuste sutil para que las mayúsculas con tilde no choquen */
+}
+
+.message-card h3{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:58px;
+
+    color:var(--primary-dark);
+
+    margin:30px 0;
+
+}
+
+.message-card p{
+
+font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic; /* Le da el toque romántico */
+    font-weight: 500;
+    color: #5d6770; /* Gris azulado suave que va con tus acuarelas */
+    line-height: 1.6;
+    max-width: 300px;
+    margin: 10px auto 35px; /* Reducimos un poco el margen superior */
+
+}
+/*==================================
+    COMPONENTES GENERALES
+==================================*/
+
+.section-title{
+
+  font-family: 'Cormorant Garamond', serif; /* Mantener la fuente elegante */
+    font-size: 42px; /* Tu tamaño original */
+    font-weight: 500; /* Un peso medio para que se vea refinado, no muy grueso */
+    font-style: italic; /* ¡El toque mágico de la Opción 1! */
+    color: var(--primary-dark); /* Tu color original */
+    margin-bottom: 25px; /* Un poco más de espacio abajo para que respire */
+    line-height: 1.2; /* Ajuste sutil para que las mayúsculas con tilde no choquen */
+}
+
+
+.section-subtitle{
+font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic; /* Le da el toque romántico */
+    font-weight: 500;
+    color: #5d6770; /* Gris azulado suave que va con tus acuarelas */
+    line-height: 1.6;
+    max-width: 300px;
+    margin: 10px auto 35px; /* Reducimos un poco el margen superior */
+
+}
+
+.card{
+
+    padding:var(--section-space) 35px;
+
+    text-align:center;
+
+    border-top:1px solid rgba(84,118,168,.08);
+
+}
+
+.separator{
+
+    width:90px;
+
+    height:2px;
+
+    background:#8EB8E5;
+
+    margin:25px auto;
+
+    border-radius:20px;
+
+}
+/*=========================
+    CEREMONIA
+==========================*/
+
+.section-icon{
+
+    font-size:60px;
+
+    color:#7FA6D7;
+
+    display:block;
+
+    margin-bottom:20px;
+
+}
+
+.event-card{
+
+    background:linear-gradient(
+        180deg,
+        #FFFFFF,
+        #F8FBFF
+    );
+
+    border-radius:24px;
+
+    padding:40px 30px;
+
+    margin-top:35px;
+
+    border:1px solid rgba(136,174,221,.15);
+
+    transition:.35s ease;
+
+}
+.event-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 35px rgba(84,118,168,.12);
+
+}
+
+.event-card h3{
+
+    font-family:'Cormorant Garamond', serif;
+
+    font-size:34px;
+
+    color:#5476A8;
+
+    margin-bottom:20px;
+
+}
+
+.event-time,
+.event-address{
+
+    color:#666;
+
+    margin-bottom:15px;
+
+    font-size:17px;
+
+}
+
+.event-time i,
+.event-address i{
+
+    color:#7FA6D7;
+
+    margin-right:8px;
+
+}
+
+.map-btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:14px 34px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #8EB8E5,
+        #5476A8
+    );
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(84,118,168,.20);
+
+}
+
+.map-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 18px 30px rgba(84,118,168,.30);
+
+}
+.reception-section{
+
+    margin-top:30px;
+
+}
+
+/*=========================
+    SEPARADORES
+==========================*/
+
+.section-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0; /* Reducido de 40px a 20px */
+}
+
+.section-divider img {
+    /* Incrementamos el tamaño aquí. Prueba entre 150px y 250px según tu gusto */
+    width: 340px; 
+    height: auto; /* Mantiene la proporción de la imagen */
+    opacity: 0.65;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.section-divider img:hover {
+    transform: scale(1.08);
+    opacity: 1;
+}
+
+.open-btn,
+.map-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+.open-btn::before,
+.map-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.35),
+        transparent
+    );
+
+    transition:.8s;
+
+}
+
+.open-btn:hover::before,
+.map-btn:hover::before{
+
+    left:120%;
+
+}
+@keyframes floatFlower{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}/*=========================
+    BOTÓN MÚSICA
+==========================*/
+
+.music-button{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        135deg,
+        #8EB8E5,
+        #5476A8
+    );
+
+    color:white;
+
+    font-size:22px;
+
+    z-index:999;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+    transition:.35s;
+
+}
+
+.music-button:hover{
+
+    transform:scale(1.08);
+
+}
+
+.hidden-music{
+
+    opacity:0;
+
+    pointer-events:none;
+
+}
+
+.show-music{
+
+    opacity:1;
+
+    pointer-events:auto;
+
+}
+
+.music-playing{
+
+    animation:rotateMusic 6s linear infinite;
+
+}
+
+@keyframes rotateMusic{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+/*=========================
+    VESTIMENTA
+=========================*/
+
+.dress-section{
+
+    margin-top:30px;
+
+}
+
+.dress-section .event-card p{
+
+    font-size:18px;
+
+    margin:15px 0;
+
+    color:#666;
+
+}
+/*=========================
+    MENSAJE FINAL
+=========================*/
+
+.signature{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:60px;
+
+    color:#5476A8;
+
+    margin-top:30px;
+
+}
+
+.date-final{
+
+    margin-top:15px;
+
+    letter-spacing:3px;
+
+    color:#777;
+
+    font-size:18px;
+
+}
