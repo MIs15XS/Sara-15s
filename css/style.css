@@ -497,14 +497,13 @@ font-family: 'Cormorant Garamond', serif;
 }
 
 .event-time,
-.event-address{
-
-    color:#666;
-
-    margin-bottom:15px;
-
-    font-size:17px;
-
+.event-address {
+    font-family: 'Cormorant Garamond', serif !important; /* Fuerza directamente la tipografía de tus títulos */
+    font-style: italic !important;   /* Fuerza la letra cursiva elegante */
+    font-weight: 500 !important;     /* Peso 500 para que se lea perfectamente */
+    color: #5d6770 !important;       /* El mismo color gris azulado elegante que tus otros textos */
+    margin-bottom: 15px;
+    font-size: 20px !important;      /* Tamaño óptimo de lectura (20px) igual que tus subtítulos */
 }
 
 .event-time i,
@@ -512,9 +511,9 @@ font-family: 'Cormorant Garamond', serif;
 
     color:#7FA6D7;
 
-    margin-right:8px;
 
 }
+
 
 .map-btn{
 
